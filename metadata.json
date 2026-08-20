@@ -1,0 +1,6 @@
+{
+  "name": "LUNO AI",
+  "description": "Fast, friendly, and intelligent multilingual AI assistant for chat, creative workflows, image generation, presentations, videos, and smart problem solving.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
